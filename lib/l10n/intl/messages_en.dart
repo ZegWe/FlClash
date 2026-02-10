@@ -757,6 +757,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "specialProxy": MessageLookupByLibrary.simpleMessage("Special proxy"),
     "specialRules": MessageLookupByLibrary.simpleMessage("special rules"),
     "speedStatistics": MessageLookupByLibrary.simpleMessage("Speed statistics"),
+    "showTrayTraffic": MessageLookupByLibrary.simpleMessage("Show traffic statistics in status bar"),
+    "showTrayTrafficDesc": MessageLookupByLibrary.simpleMessage("Display real-time upload and download speed in the status bar"),
     "stackMode": MessageLookupByLibrary.simpleMessage("Stack mode"),
     "standard": MessageLookupByLibrary.simpleMessage("Standard"),
     "standardModeDesc": MessageLookupByLibrary.simpleMessage(

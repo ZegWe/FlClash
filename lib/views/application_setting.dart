@@ -234,6 +234,28 @@ class CrashlyticsItem extends ConsumerWidget {
     );
   }
 }
+class ShowTrayTrafficItem extends ConsumerWidget {
+  const ShowTrayTrafficItem({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final showTrayTitle = ref.watch(
+      appSettingProvider.select((state) => state.showTrayTitle),
+    );
+    return ListItem.switchItem(
+      title: Text(appLocalizations.showTrayTraffic),
+      subtitle: Text(appLocalizations.showTrayTrafficDesc),
+      delegate: SwitchDelegate(
+        value: showTrayTitle,
+        onChanged: (value) {
+          ref
+              .read(appSettingProvider.notifier)
+              .update((state) => state.copyWith(showTrayTitle: value));
+        },
+      ),
+    );
+  }
+}
 
 class AutoCheckUpdateItem extends ConsumerWidget {
   const AutoCheckUpdateItem({super.key});
@@ -276,6 +298,7 @@ class ApplicationSettingView extends StatelessWidget {
       AnimateTabItem(),
       OpenLogsItem(),
       CloseConnectionsItem(),
+      if (system.isMacOS) ShowTrayTrafficItem(),
       UsageItem(),
       if (system.isAndroid) CrashlyticsItem(),
       AutoCheckUpdateItem(),

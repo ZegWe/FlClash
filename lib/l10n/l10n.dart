@@ -3578,6 +3578,26 @@ class AppLocalizations {
       args: [],
     );
   }
+  
+  /// `Show traffic statistics in status bar`
+  String get showTrayTraffic {
+    return Intl.message(
+      'Show traffic statistics in status bar',
+      name: 'showTrayTraffic',
+      desc: 'Setting to show/hide traffic statistics in macOS status bar',
+      args: [],
+    );
+  }
+
+  /// `Display real-time upload and download speed in the status bar`
+  String get showTrayTrafficDesc {
+    return Intl.message(
+      'Display real-time upload and download speed in the status bar',
+      name: 'showTrayTrafficDesc',
+      desc: 'Description for status bar traffic display',
+      args: [],
+    );
+  }
 
   /// `The current page has changes. Are you sure you want to reset?`
   String get resetPageChangesTip {

@@ -510,6 +510,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "specialProxy": MessageLookupByLibrary.simpleMessage("特殊代理"),
     "specialRules": MessageLookupByLibrary.simpleMessage("特殊规则"),
     "speedStatistics": MessageLookupByLibrary.simpleMessage("网速统计"),
+    "showTrayTraffic": MessageLookupByLibrary.simpleMessage("在状态栏显示流量统计"),
+    "showTrayTrafficDesc": MessageLookupByLibrary.simpleMessage("在 macOS 状态栏实时显示上传和下载速度"),
     "stackMode": MessageLookupByLibrary.simpleMessage("栈模式"),
     "standard": MessageLookupByLibrary.simpleMessage("标准"),
     "standardModeDesc": MessageLookupByLibrary.simpleMessage(
